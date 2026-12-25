@@ -7,7 +7,7 @@ Plants vs. Zombies versus matches with friends, as a mod for two other games:
 
 ## Get the mod
 
-**[Open the builder](https://slopstersslop.github.io/pvz-versus/)**
+**[Open the builder](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/)**
 
 This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod from your own copy of the game.
 
@@ -44,6 +44,15 @@ You can also download `coopdx.html` or `minecraft.html` from this repository and
 
 Every player needs the mod. A server needs the jar and Fabric API too.
 
+### Bets and item matches in Minecraft
+
+Press **Bets** at the TV, or use `/pvz bet`.
+
+- **Bets:** if you are not playing the next match, click who you think will win and put in your items. If you are right, you get them back plus an even share of the items bet on the other player. Bets close when the cards go down. If nobody bet against you, your items come back.
+- **Item matches:** press **Item Match** on that page, or use `/pvz challenge <player>`. You both put items up and both have to agree. The winner of your next match against each other gets everything.
+- A player who leaves during the match loses it. If the match is called off or the server stops, everybody gets their items back.
+- `/pvz cancel` calls off your bet or item match before the match starts.
+
 ## What is in it
 
 - Plants against zombies, one player on each side, with the original animations, sounds and music
@@ -53,6 +62,37 @@ Every player needs the mod. A server needs the jar and Fabric API too.
 - A battle line: other players wait, watch and get their turn
 
 Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team.
+
+## What is different from PvZ Plus Plus
+
+The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, sudden death, damage and speeds, and the same costs and recharge times for its cards. These things are different.
+
+**In both mods**
+
+- You play online with friends, each on their own screen, instead of two players at one PC.
+- More players can join. They wait in a battle line, watch, and get their turn.
+- There are three ways to choose cards: custom, random and quick battles.
+- Each side can ban up to five cards before a match, if the host turns bans on.
+- The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
+- Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
+- Some upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Cattail 275 and Cob Cannon 600.
+- Cattail stands on grass. Gold Magnet collects sun, because there are no coins.
+- The host can turn on extra zombies: Giga-gargantuar and the six Zombotany zombies.
+- The lawn has no water, so Lily Pad, Tangle Kelp and Sea-shroom are left out. Blover and Marigold are left out too.
+
+**Only in sm64coopdx**
+
+- A 3D lawn. You walk around as Mario, pick up sun or brains, carry your card to a square and plant it there.
+- Mario stands on a Cob Cannon to aim and fire it, and can hit the other team.
+- The 2D board is still there, and the host chooses which one to use.
+
+**Only in Minecraft**
+
+- You play on a TV that you craft and place in your world. Friends nearby can watch the match on it.
+- While you play, Minecraft's own music and sounds are silent, hostile mobs leave you alone and you cannot be hurt.
+- You can bet Minecraft items on who will win, or challenge somebody to a match for items.
+- Anybody near the TV hears the match. Each player can set how loud PvZ music and PvZ sounds are, or turn them off, with the sliders on the TV or in Options, Music & Sounds.
+- The results screen shows the players' own Minecraft faces.
 
 ## Good to know
 
@@ -66,6 +106,7 @@ Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants ca
 - [PvZ Plus Plus](https://github.com/ThomasDarkson/PvZPlusPlus): Thomas Darkson
 - [stabledecompile](https://github.com/InLiothixi/stabledecompile): InLiothixi
 - [PvZ Widescreen](https://github.com/HenryJk/PvZWidescreen): HenryJk
+- Minecraft TV and lawn path repair: Slopster. The TV uses the spruce planks texture from Minecraft by Mojang.
 - sm64coopdx: Coop Deluxe Team
 - Fabric: FabricMC
 
@@ -81,11 +122,11 @@ These licences do not cover the Plants vs. Zombies art, music, sounds and names,
 
 ## For the original creators
 
-If you made any of the art, music, sounds or other assets used here and want this project taken down, please post in [Discussions](https://github.com/slopstersslop/pvz-versus/discussions).
+If you made any of the art, music, sounds or other assets used here and want this project taken down, please post in [Discussions](https://github.com/slopstersslop/PVZ-VERSUS-PORTS/discussions).
 
 ## AI disclosure
 
-AI was used only for the code, which was made with Claude by Anthropic. No AI was used to create any of the game's art, music, sounds or voices. The simple pictures on the Minecraft TV block were drawn by a script.
+AI was used only for the code, which was made with Claude by Anthropic. No AI was used to create any art, music, sounds or voices.
 
 ---
 
