@@ -49,8 +49,9 @@ Every player needs the mod. A server needs the jar and Fabric API too.
 Press **Bets** at the TV, or use `/pvz bet`.
 
 - **Bets:** if you are not playing the next match, click who you think will win and put in your items. If you are right, you get them back plus an even share of the items bet on the other player. Bets close when the cards go down. If nobody bet against you, your items come back.
-- **Item matches:** press **Item Match** on that page, or use `/pvz challenge <player>`. You both put items up and both have to agree. The winner of your next match against each other gets everything.
+- **Item matches:** press **Item Match** on that page. Both players have to be at the TV. You both put items up and both have to agree. The winner of your next match against each other gets everything.
 - A player who leaves during the match loses it. If the match is called off or the server stops, everybody gets their items back.
+- A match can only be started at a TV. There is no command for it.
 - `/pvz cancel` calls off your bet or item match before the match starts.
 
 ## What is in it
