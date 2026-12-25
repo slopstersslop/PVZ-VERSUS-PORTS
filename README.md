@@ -7,7 +7,7 @@ Plants vs. Zombies versus matches with friends, as a mod for two other games:
 
 ## Get the mod
 
-**[Open the builder](https://fuckkkkagasga.github.io/pvz-versus/)**
+**[Open the builder](https://slopstersslop.github.io/pvz-versus/)**
 
 This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod from your own copy of the game.
 
@@ -78,6 +78,10 @@ The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) an
 - PvZ Widescreen: GNU GPL version 3 ([LICENSE-PvZWidescreen.txt](LICENSE-PvZWidescreen.txt)). Some of its pictures are used, by way of PvZ Plus Plus.
 
 These licences do not cover the Plants vs. Zombies art, music, sounds and names, which belong to EA and PopCap.
+
+## For the original creators
+
+If you made any of the art, music, sounds or other assets used here and want this project taken down, please post in [Discussions](https://github.com/slopstersslop/pvz-versus/discussions).
 
 ## AI disclosure
 
