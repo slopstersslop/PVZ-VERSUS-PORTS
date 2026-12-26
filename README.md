@@ -18,7 +18,7 @@ This project has no Plants vs. Zombies files in it. The builder is a web page th
 You need:
 
 - Plants vs. Zombies: Game of the Year Edition for PC
-- An internet connection. The page downloads its tools, and some art from the PvZ Plus Plus project.
+- An internet connection. The page downloads its tools, and some art from the PvZ Plus Plus and stabledecompile projects.
 
 Your game files stay on your computer. Nothing is uploaded.
 
@@ -60,12 +60,15 @@ Press **Bets** at the TV, or use `/pvz bet`.
 - Custom, random and quick battles
 - Card bans, up to five for each side
 - Optional upgrade plants and extra zombies
+- A computer opponent, for playing alone or filling up a team
+- Match modifiers, such as double health, faster recharge or no lawn mowers
 - Cards show how many seconds are left until they are ready
 - A battle line: other players wait, watch and get their turn
-- Five lawns: Day, Night, Pool, Fog and Roof. The host picks one, or the players vote, with map bans if the host turns them on
+- Nine lawns: Day, Night, Pool, Fog, Roof, Full Pool, 6 Lane Day, Dirt Lane and Dirt Lane Night. The host picks one, or the players vote, with map bans if the host turns them on
+- Every lawn plays its own music from the original game, and the drums join in when many zombies are on the lawn
 - Rounds: the two teams change sides after each match, and the first to win enough matches wins the round. Best of 3 is the usual setting; the host can choose from a single match up to best of 9
 
-Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. The Roof is always played on the 2D board.
+Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. The Roof and the four new lawns are always played on the 2D board.
 
 ## What is different from PvZ Plus Plus
 
@@ -80,15 +83,21 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - There are three ways to choose cards: custom, random and quick battles.
 - Each side can ban up to five cards before a match, if the host turns bans on.
 - The host can also ban cards for everybody, choose how much sun and how many brains the sides start with, and set how fast sun plants and gravestones produce.
+- The host can change the price, speed and recharge time of single cards, move the line between the two sides, and turn on match modifiers.
+- You can play against the computer, on three levels.
 - The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
 - Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
-- Some upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Cattail 275 and Cob Cannon 600.
+- Upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Twin Sunflower 200, Gloom-shroom 225, Winter Melon 500, Spikerock 225, Cattail 275 and Cob Cannon 600.
 - Cattail also stands on grass. Gold Magnet collects sun, because there are no coins.
-- The host can turn on extra zombies: Giga-gargantuar and the six Zombotany zombies.
-- Lily Pad, Tangle Kelp, Sea-shroom, Snorkel Zombie and Dolphin Rider Zombie can be used on the Pool and Fog lawns, and Flower Pot on the Roof.
+- The host can turn on extra zombies: Giga-gargantuar (650), Giga Football Zombie (550) and the six Zombotany zombies.
+- Lily Pad, Tangle Kelp, Sea-shroom, Snorkel Zombie and Dolphin Rider Zombie can be used on the Pool, Fog and Full Pool lawns, and Flower Pot on the Roof and the Dirt Lanes.
 - Zombies can place gravestones in the pool. They float on ducky tubes.
-- Snorkel and Dolphin Rider Zombies walk in from the right. Other zombies that come up in the pool wear seaweed.
-- Blover, Marigold and the Balloon Zombie are left out.
+- Snorkel Zombies come up from under the water, on any square of the zombies' side. Dolphin Rider Zombies walk in from the right. Other zombies that come up in the pool wear seaweed.
+- Football, Jack-in-the-Box and Newspaper Zombies can go into the pool too, on a ducky tube.
+- Four lawns are new. In Full Pool every lane is water, 6 Lane Day has six lanes of grass, and in the two Dirt Lanes plants need a Flower Pot in the middle lane.
+- Three more zombie cards: Balloon Zombie (325), Bungee Zombie (125) and Imp (25). The Balloon Zombie flies over the plants. Cactus and Cattail pop its balloon, explosions do too, and Blover blows it away. The Bungee Zombie takes a plant away unless an Umbrella Leaf is near.
+- Blover also clears the fog for a while.
+- Marigold is left out.
 
 **Only in sm64coopdx**
 
@@ -103,6 +112,7 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - You can bet Minecraft items on who will win the round, or challenge somebody to a match for items.
 - Anybody near the TV hears the match. Each player can set how loud PvZ music and PvZ sounds are, or turn them off, with the sliders on the TV or in Options, Music & Sounds.
 - The results screen shows the players' own Minecraft faces.
+- The computer opponent plays under a Minecraft name, such as Herobrine or jeb_, or a name the host types in.
 
 ## Good to know
 
@@ -114,9 +124,9 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 
 - Plants vs. Zombies (art, music, sounds): PopCap and EA
 - [PvZ Plus Plus](https://github.com/ThomasDarkson/PvZPlusPlus): Thomas Darkson
-- [stabledecompile](https://github.com/InLiothixi/stabledecompile): InLiothixi
+- [stabledecompile](https://github.com/InLiothixi/stabledecompile): InLiothixi (also the Giga Football Zombie art)
 - [PvZ Widescreen](https://github.com/HenryJk/PvZWidescreen): HenryJk
-- Minecraft TV and lawn path repair: Slopster. The TV uses the spruce planks texture from Minecraft by Mojang.
+- Minecraft TV, lawn path repair and the four new lawns (put together from the original art): Slopster. The TV uses the spruce planks texture from Minecraft by Mojang.
 - sm64coopdx: Coop Deluxe Team
 - Fabric: FabricMC
 
