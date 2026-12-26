@@ -48,8 +48,8 @@ Every player needs the mod. A server needs the jar and Fabric API too.
 
 Press **Bets** at the TV, or use `/pvz bet`.
 
-- **Bets:** if you are not playing the next match, click who you think will win and put in your items. If you are right, you get them back plus an even share of the items bet on the other player. Bets close when the cards go down. If nobody bet against you, your items come back.
-- **Item matches:** press **Item Match** on that page. Both players have to be at the TV. You both put items up and both have to agree. The winner of your next match against each other gets everything. Item matches are always one against one, so agreeing to one turns team battles off.
+- **Bets:** if you are not playing in the next round, click who you think will win and put in your items. If you are right, you get them back plus an even share of the items bet on the other player. Bets close when the cards go down. If nobody bet against you, your items come back.
+- **Item matches:** press **Item Match** on that page. Both players have to be at the TV. You both put items up and both have to agree. The winner of your next round against each other gets everything. Item matches are always one against one, so agreeing to one turns team battles off.
 - A player who leaves during the match loses it. If the match is called off or the server stops, everybody gets their items back.
 - A match can only be started at a TV. There is no command for it.
 - `/pvz cancel` calls off your bet or item match before the match starts.
@@ -62,8 +62,10 @@ Press **Bets** at the TV, or use `/pvz bet`.
 - Optional upgrade plants and extra zombies
 - Cards show how many seconds are left until they are ready
 - A battle line: other players wait, watch and get their turn
+- Five lawns: Day, Night, Pool, Fog and Roof. The host picks one, or the players vote, with map bans if the host turns them on
+- Rounds: the two teams change sides after each match, and the first to win enough matches wins the round. Best of 3 is the usual setting; the host can choose from a single match up to best of 9
 
-Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team.
+Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. The Roof is always played on the 2D board.
 
 ## What is different from PvZ Plus Plus
 
@@ -81,9 +83,12 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
 - Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
 - Some upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Cattail 275 and Cob Cannon 600.
-- Cattail stands on grass. Gold Magnet collects sun, because there are no coins.
+- Cattail also stands on grass. Gold Magnet collects sun, because there are no coins.
 - The host can turn on extra zombies: Giga-gargantuar and the six Zombotany zombies.
-- The lawn has no water, so Lily Pad, Tangle Kelp and Sea-shroom are left out. Blover and Marigold are left out too.
+- Lily Pad, Tangle Kelp, Sea-shroom, Snorkel Zombie and Dolphin Rider Zombie can be used on the Pool and Fog lawns, and Flower Pot on the Roof.
+- Zombies can place gravestones in the pool. They float on ducky tubes.
+- Snorkel and Dolphin Rider Zombies walk in from the right. Other zombies that come up in the pool wear seaweed.
+- Blover, Marigold and the Balloon Zombie are left out.
 
 **Only in sm64coopdx**
 
@@ -95,7 +100,7 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 
 - You play on a TV that you craft and place in your world. Friends nearby can watch the match on it.
 - While you play, Minecraft's own music and sounds are silent, hostile mobs leave you alone and you cannot be hurt.
-- You can bet Minecraft items on who will win, or challenge somebody to a match for items.
+- You can bet Minecraft items on who will win the round, or challenge somebody to a match for items.
 - Anybody near the TV hears the match. Each player can set how loud PvZ music and PvZ sounds are, or turn them off, with the sliders on the TV or in Options, Music & Sounds.
 - The results screen shows the players' own Minecraft faces.
 
