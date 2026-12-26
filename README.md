@@ -49,17 +49,18 @@ Every player needs the mod. A server needs the jar and Fabric API too.
 Press **Bets** at the TV, or use `/pvz bet`.
 
 - **Bets:** if you are not playing the next match, click who you think will win and put in your items. If you are right, you get them back plus an even share of the items bet on the other player. Bets close when the cards go down. If nobody bet against you, your items come back.
-- **Item matches:** press **Item Match** on that page. Both players have to be at the TV. You both put items up and both have to agree. The winner of your next match against each other gets everything.
+- **Item matches:** press **Item Match** on that page. Both players have to be at the TV. You both put items up and both have to agree. The winner of your next match against each other gets everything. Item matches are always one against one, so agreeing to one turns team battles off.
 - A player who leaves during the match loses it. If the match is called off or the server stops, everybody gets their items back.
 - A match can only be started at a TV. There is no command for it.
 - `/pvz cancel` calls off your bet or item match before the match starts.
 
 ## What is in it
 
-- Plants against zombies, one player on each side, with the original animations, sounds and music
+- Plants against zombies, one player on each side or in teams of two, with the original animations, sounds and music
 - Custom, random and quick battles
 - Card bans, up to five for each side
 - Optional upgrade plants and extra zombies
+- Cards show how many seconds are left until they are ready
 - A battle line: other players wait, watch and get their turn
 
 Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team.
@@ -71,9 +72,12 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 **In both mods**
 
 - You play online with friends, each on their own screen, instead of two players at one PC.
+- Up to four players can play in one match: the host can turn on team battles, two against two. A team shares its sun or brains and its cards.
+- Two players cannot take the same side one against one. Asking for the taken side makes the two swap.
 - More players can join. They wait in a battle line, watch, and get their turn.
 - There are three ways to choose cards: custom, random and quick battles.
 - Each side can ban up to five cards before a match, if the host turns bans on.
+- The host can also ban cards for everybody, choose how much sun and how many brains the sides start with, and set how fast sun plants and gravestones produce.
 - The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
 - Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
 - Some upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Cattail 275 and Cob Cannon 600.
