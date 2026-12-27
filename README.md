@@ -18,7 +18,7 @@ This project has no Plants vs. Zombies files in it. The builder is a web page th
 You need:
 
 - Plants vs. Zombies: Game of the Year Edition for PC
-- An internet connection. The page downloads its tools, and some art from the PvZ Plus Plus and stabledecompile projects.
+- An internet connection. The page downloads its tools.
 
 Your game files stay on your computer. Nothing is uploaded.
 
