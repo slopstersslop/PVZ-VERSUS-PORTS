@@ -57,18 +57,20 @@ Press **Bets** at the TV, or use `/pvz bet`.
 ## What is in it
 
 - Plants against zombies, one player on each side or in teams of two, with the original animations, sounds and music
-- Custom, random and quick battles
+- Custom, random and quick battles. Quick battles deal both sides random cards that can hold out against each other
+- 6 to 10 cards for each side
+- Optional Imitaters for both sides
 - Card bans, up to five for each side
 - Optional upgrade plants and extra zombies
 - A computer opponent, for playing alone or filling up a team
 - Match modifiers, such as double health, faster recharge or no lawn mowers
 - Cards show how many seconds are left until they are ready
 - A battle line: other players wait, watch and get their turn
-- Nine lawns: Day, Night, Pool, Fog, Roof, Full Pool, 6 Lane Day, Dirt Lane and Dirt Lane Night. The host picks one, or the players vote, with map bans if the host turns them on
+- Ten lawns: Day, Night, Pool, Fog, Roof, Full Pool, 6 Lane Day, Dirt Lane, Dirt Lane Night and Inverse Pool. The host picks one, leaves it to chance, or the players vote, with map bans if the host turns them on
 - Every lawn plays its own music from the original game, and the drums join in when many zombies are on the lawn
 - Rounds: the two teams change sides after each match, and the first to win enough matches wins the round. Best of 3 is the usual setting; the host can choose from a single match up to best of 9
 
-Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. The Roof and the four new lawns are always played on the 2D board.
+Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. Every lawn has a 3D version, even the sloping Roof.
 
 ## What is different from PvZ Plus Plus
 
@@ -80,10 +82,13 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - Up to four players can play in one match: the host can turn on team battles, two against two. A team shares its sun or brains and its cards.
 - Two players cannot take the same side one against one. Asking for the taken side makes the two swap.
 - More players can join. They wait in a battle line, watch, and get their turn.
-- There are three ways to choose cards: custom, random and quick battles.
+- There are three ways to choose cards: custom, random and quick battles. Random cards follow the host's rules, and the plants always get an answer to every zombie the other side is dealt.
+- The host can raise the number of cards each side has from 6 up to 10.
+- The host can turn on Imitaters. Each side can then take one, as a second copy of any card. The copied card is grey. A copied plant is grey on the lawn too. The zombies send an Imitater Zombie, which turns into the copied zombie in its own colors.
 - Each side can ban up to five cards before a match, if the host turns bans on.
+- The last defense against a zombie cannot be banned. For example, one of Cactus, Cattail and Blover always stays against the Balloon Zombie.
 - The host can also ban cards for everybody, choose how much sun and how many brains the sides start with, and set how fast sun plants and gravestones produce.
-- The host can change the price, speed and recharge time of single cards, move the line between the two sides, and turn on match modifiers.
+- The host can change the price, speed and recharge time of single cards (Wall-nut, Tall-nut, Pumpkin and Garlic have health instead of speed), move the line between the two sides, and turn on match modifiers.
 - You can play against the computer, on three levels.
 - The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
 - Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
@@ -94,7 +99,7 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - Zombies can place gravestones in the pool. They float on ducky tubes.
 - Snorkel Zombies come up from under the water, on any square of the zombies' side. Dolphin Rider Zombies walk in from the right. Other zombies that come up in the pool wear seaweed.
 - Football, Jack-in-the-Box and Newspaper Zombies can go into the pool too, on a ducky tube.
-- Four lawns are new. In Full Pool every lane is water, 6 Lane Day has six lanes of grass, and in the two Dirt Lanes plants need a Flower Pot in the middle lane.
+- Five lawns are new. In Full Pool every lane is water, 6 Lane Day has six lanes of grass, in the two Dirt Lanes plants need a Flower Pot in the middle lane, and Inverse Pool has two lanes of grass between two pools.
 - Three more zombie cards: Balloon Zombie (325), Bungee Zombie (125) and Imp (25). The Balloon Zombie flies over the plants. Cactus and Cattail pop its balloon, explosions do too, and Blover blows it away. The Bungee Zombie takes a plant away unless an Umbrella Leaf is near.
 - Blover also clears the fog for a while.
 - Marigold is left out.
@@ -108,6 +113,7 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 **Only in Minecraft**
 
 - You play on a TV that you craft and place in your world. Friends nearby can watch the match on it.
+- Whoever placed the TV is the host while they are at it. When the host leaves, the player who has been at the TV the longest takes over.
 - While you play, Minecraft's own music and sounds are silent, hostile mobs leave you alone and you cannot be hurt.
 - You can bet Minecraft items on who will win the round, or challenge somebody to a match for items.
 - Anybody near the TV hears the match. Each player can set how loud PvZ music and PvZ sounds are, or turn them off, with the sliders on the TV or in Options, Music & Sounds.
