@@ -28,7 +28,7 @@ You can also download `game.html`, `play.html`, `coopdx.html`, `minecraft.html` 
 
 ### Play in the browser
 
-1. Open the [browser game](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/game.html) and choose your `main.pak`. The page saves what it makes in your browser, so you only do this once. After that, it opens straight into the game.
+1. Open the [browser game](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/game.html) and choose your `main.pak`. The page saves what it makes in your browser, so you only do this once. After that, you only type your name and press Play.
 2. Choose a side and press **Let's Rock!** The Computer button sets how good your opponent is.
 3. To play with friends, press **Invite** and send them the link. They need their own `main.pak` too. Up to seven friends can join; whoever is not playing watches and waits in the line.
 
