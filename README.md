@@ -24,12 +24,12 @@ You need:
 
 Your game files stay on your computer. Nothing is uploaded.
 
-You can also download `play.html`, `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
+You can also download `game.html`, `play.html`, `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
 
 ### Play in the browser
 
-1. Open the [browser game](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/play.html) and choose your `main.pak`. The page saves what it makes in your browser, so you only do this once.
-2. Press **Play**, choose a side and press **Let's Rock!** The Computer button sets how good your opponent is.
+1. Open the [browser game](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/game.html) and choose your `main.pak`. The page saves what it makes in your browser, so you only do this once. After that, it opens straight into the game.
+2. Choose a side and press **Let's Rock!** The Computer button sets how good your opponent is.
 3. To play with friends, press **Invite** and send them the link. They need their own `main.pak` too. Up to seven friends can join; whoever is not playing watches and waits in the line.
 
 The game runs in the browser of the player who made the link, so that tab has to stay open. A public [PeerJS](https://peerjs.com) server brings the browsers together. Then they connect directly, so you and your friends can see each other's IP address. Only share the link with people you trust. Some networks do not allow direct connections.
