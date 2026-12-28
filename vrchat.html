@@ -47,6 +47,23 @@ details{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}summar
 .pvz #work #step{text-align:center}
 @media(max-width:560px){.pvz main{padding:42px 36px 70px 30px}.pvz main::before{border-image-width:58px 72px 67px 64px}.pvz main::after{scale:.7;top:-38px}}
 .pvz .soft{color:#c9cbe0}.pvz section{border-color:#6b6d91}
+/* before a main.pak was chosen: the art that is already in the page */
+.pre body{background:#2c5a18 var(--lawn) 38% center/cover fixed;padding-top:14px}
+.pre body::before{content:"";display:block;width:min(440px,86vw);aspect-ratio:600/313;margin:0 auto -14px;position:relative;z-index:1;background:var(--faces) center/contain no-repeat}
+.pre main{position:relative;z-index:0;background:none;box-shadow:none;border-radius:0;padding:44px 40px 40px;color:var(--ink);--ink:#f8e9c8;--soft:#e6cfa6;--leaf2:#b9ec6c;--line:#8a4a22;--bad:#ffb09a}
+.pre main::before{content:"";position:absolute;inset:0;z-index:-1;border-style:solid;border-width:0;border-image:var(--wood) 40 70 40 70 fill/40px 70px stretch}
+.pre h1,.pre h2,.pre summary{color:#ffd95e;text-shadow:0 2px 0 #2a0f04}
+.pre .soft{color:var(--soft)}.pre section{border-color:var(--line)}.pre main a:not(.btn){color:var(--leaf2)}
+.pre main code{background:#2a0f04;color:#f8e9c8}.pre main #who{background:#2a0f04;color:#f8e9c8;border-color:#8a4a22}
+.pre #drop{background:var(--note) center/100% 100% no-repeat;border:0;border-radius:0;color:#3d2a10;padding:46px 30px 42px}.pre #drop.over{filter:brightness(1.12)}
+.pre main .btn,.pre #drop b{border-style:solid;border-width:0;border-radius:0;background:none;border-image:var(--key) 26 fill/18px stretch;color:#fff1c9;text-shadow:0 2px 0 #2a0f04;font-weight:700;padding:14px 30px}
+.pre main .btn:hover,.pre #drop:hover b{background:none;border-image-source:var(--key2)}
+.pre main :focus-visible,.pre input:focus-visible+b{outline:3px solid #ffd95e;outline-offset:3px}
+.pre .bar{width:446px;height:87px;margin:10px auto;padding:13px 13px 0 80px;border-radius:0;background:var(--bank) no-repeat;overflow:visible}
+.pre .bar i{position:relative;height:59px;background:var(--turf) left top no-repeat}
+.pre .bar i::after{content:"";position:absolute;right:-16px;top:14px;width:32px;height:31px;background:var(--brain)}
+.pre #work #step{text-align:center}
+@media(max-width:560px){.pre main{padding:38px 24px 30px}.pre .bar{zoom:.62}}
 </style>
 </head>
 <body>
@@ -112,7 +129,8 @@ const R=44100,nap=()=>new Promise(r=>setTimeout(r));
 const part={get:0,pics:0,snd:0,zip:0},share={get:.1,pics:.5,snd:.2,zip:.2};let label='Starting';
 function show(k,v,t){part[k]=v;if(t)label=t;const p=Object.keys(part).reduce((s,k)=>s+part[k]*share[k],0);$('fill').style.width=(p*100).toFixed(1)+'%';$('step').textContent=label+' ('+Math.floor(p*100)+'%)'}
 async function get(u,o){for(let i=0;;i++){try{const r=await fetch(u,o);if(!r.ok)throw Error(r.status);return new Uint8Array(await r.arrayBuffer())}catch(e){if(i>3)throw Error('Could not download '+u+'. Check your internet connection and try again.');await new Promise(r=>setTimeout(r,600*2**i))}}}
-//---------------- the look: the game's own menu art, taken from the player's main.pak and kept in this browser. Without it the page is plain
+const START=()=>art();
+//---------------- the look: the game's own menu art, taken from the player's main.pak and kept in this browser. Until then the page wears the art it carries anyway (START)
 const db=()=>new Promise((ok,no)=>{const r=indexedDB.open('pvz-versus',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 async function store(mode,f){const b=await db();try{return await new Promise((ok,no)=>{const t=b.transaction('files',mode);let v;f(t.objectStore('files'),x=>v=x);t.oncomplete=()=>ok(v);t.onerror=t.onabort=()=>no(t.error||Error('stopped'))})}finally{b.close()}}
 const LOOK=['images/titlescreen.jpg','images/pvz_logo.jpg','images/pvz_logo_.png','images/options_menuback.jpg','images/options_menuback_.png','images/loadbar_dirt.png','images/loadbar_grass.png','reanim/sodrollcap.png','images/dialog_header.png',
@@ -142,12 +160,18 @@ async function dress(F){
   const row=l=>{const[c,g]=sheet(l.reduce((s,a)=>s+a.width,0),l[0].height);let x=0;for(const a of l){g.drawImage(a,x,0);x+=a.width}return c},one=a=>{const[c,g]=sheet(a.width,a.height);g.drawImage(a,0,0);return c},three=p=>['left','middle','right'].map(x=>im[p+x]);
   const rows=['top','center','bottom'].map(y=>row(three('dialog_'+y))),[panel,g]=sheet(rows[0].width,rows.reduce((s,r)=>s+r.height,0));let y=0;for(const r of rows){g.drawImage(r,0,y);y+=r.height}
   const V={title:one(im.titlescreen),logo:cut('pvz_logo'),stone:cut('options_menuback'),dirt:one(im.loadbar_dirt),grass:one(im.loadbar_grass),roll:one(im.sodrollcap),skull:one(im.dialog_header),back:one(im.options_backtogamebutton0),back2:one(im.options_backtogamebutton2),box0:one(im.options_checkbox0),box1:one(im.options_checkbox1),slot:one(im.options_sliderslot),knob:one(im.options_sliderknob2),btn:row(three('button_')),btn2:row(three('button_down_')),panel};
-  await Promise.all(Object.keys(V).map(async n=>css.setProperty('--'+n,await asUrl(V[n]))));dressed=true;document.documentElement.classList.add('pvz');
+  await Promise.all(Object.keys(V).map(async n=>css.setProperty('--'+n,await asUrl(V[n]))));dressed=true;document.documentElement.classList.remove('pre');document.documentElement.classList.add('pvz');
   const mark=(q,k)=>document.querySelectorAll(q).forEach(e=>{if(!e.dataset.sign)e.dataset.sign=k});mark('h1','head');mark('main h2,summary,main label[for]','small');mark('.btn,#drop b','button');
   document.querySelectorAll('[data-sign]').forEach(e=>new MutationObserver(()=>sign(e)).observe(e,{childList:true,characterData:true,subtree:true}));new ResizeObserver(signs).observe(document.body);signs();new MutationObserver(signs).observe(document.body,{attributes:true,attributeFilter:['hidden'],subtree:true})}
+async function early(){
+  if(dressed)return;const A=await START(),X='ext/images/',im=async n=>createImageBitmap(new Blob([A[n]])),N=['dep/images/background1.png',...['plant_side','plant_side_plants','zombie_side','zombie_side_zombies','seedchooser_background','mail_background_note2','vs button','vs button_selected','seedbank','brain'].map(n=>X+n+'.png')];
+  const[lawn,p,pt,z,zt,wood,note,key,key2,bank,brain]=await Promise.all(N.map(im)),one=(a,x=0,y=0,w=a.width,h=a.height)=>{const[c,g]=sheet(w,h);g.drawImage(a,-x,-y);return c},[faces,g]=sheet(600,313);
+  g.drawImage(p,0,9);g.drawImage(pt,0,9);g.drawImage(z,296,0);g.drawImage(zt,296,0);
+  const V={lawn:one(lawn),faces,wood:one(wood),note:one(note),key:one(key),key2:one(key2),bank:one(bank),brain:one(brain),turf:one(lawn,520,330,360,59)};
+  await Promise.all(Object.keys(V).map(async n=>css.setProperty('--'+n,await asUrl(V[n]))));if(!dressed)document.documentElement.classList.add('pre')}
 const plain=e=>console.warn('plain look:',e);
 const wear=F=>{const o={};for(const n of LOOK)if(F[n])o[n]=F[n].slice();dress(o).then(()=>store('readwrite',s=>s.put(o,'look'))).catch(plain)};
-store('readonly',(s,out)=>{s.get('look').onsuccess=e=>out(e.target.result)}).then(dress).catch(plain);
+store('readonly',(s,out)=>{s.get('look').onsuccess=e=>out(e.target.result)}).then(dress).catch(plain).then(early).catch(plain);
 //---------------- sound
 const rms=(a,n=a.length)=>{let s=0;for(let i=0;i<n;i++)s+=a[i]*a[i];return Math.sqrt(s/n)};
 function resample(x,ratio){ // ratio: input samples for each output sample; windowed sinc, so nothing folds back
