@@ -1,28 +1,29 @@
 # PvZ Versus
 
-Plants vs. Zombies versus matches with friends, as a mod for two other games:
+Plants vs. Zombies versus matches with friends, in three other games:
 
 - **Super Mario 64** (sm64coopdx): play on the classic 2D board, or walk the lawn in 3D as Mario.
 - **Minecraft 26.3** (Java Edition, Fabric): play on a TV in your world while your friends watch.
+- **VRChat**: a TV prefab for your own world. Players walk up to it, and their pointer is the mouse.
 
 ## Get the mod
 
 **[Open the builder](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/)**
 
-This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod from your own copy of the game.
+This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod, or the VRChat prefab, from your own copy of the game.
 
-1. Open the builder and choose sm64coopdx or Minecraft.
+1. Open the builder and choose sm64coopdx, Minecraft or VRChat.
 2. Choose `main.pak` from your Plants vs. Zombies folder. On Steam, right-click the game, then Manage, then Browse local files.
-3. Wait a few minutes with the tab open, then save the mod.
+3. Wait a few minutes with the tab open, then save the file it makes.
 
 You need:
 
-- Plants vs. Zombies: Game of the Year Edition for PC
+- [Plants vs. Zombies: Game of the Year Edition](https://store.steampowered.com/app/3590) for PC. The newer [Plants vs. Zombies: Replanted](https://store.steampowered.com/app/3654560) does not work with the builder.
 - An internet connection. The page downloads its tools.
 
 Your game files stay on your computer. Nothing is uploaded.
 
-You can also download `coopdx.html` or `minecraft.html` from this repository and open it in your browser.
+You can also download `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
 
 ### Install it in sm64coopdx
 
@@ -43,6 +44,24 @@ You can also download `coopdx.html` or `minecraft.html` from this repository and
 | Planks | Redstone Dust | Planks |
 
 Every player needs the mod. A server needs the jar and Fabric API too.
+
+### Put it in a VRChat world
+
+You need the [VRChat Creator Companion](https://vrchat.com/home/download) and a world project (Unity 2022.3 with the Worlds SDK).
+
+1. Open your world project in Unity.
+2. Choose Assets, then Import Package, then Custom Package, and pick `PvZ Versus.unitypackage`. The first import takes a few minutes.
+3. Drag `Assets/PvZ/PvZ Versus` into your scene.
+4. For more than one TV, drag it in again. Then choose PvZ Versus, then Give every screen its own picture, in the menu at the top.
+
+Choose the Board object inside the prefab to change it for your world:
+
+- **TV:** width, height above the floor, frame on or off, frame colour
+- **Sound:** music volume, effects volume, and how far away it is heard
+- **Distances:** how far a desktop player can walk before the TV lets go, and from where the picture stands still to save work
+- **Game:** the first lawn, computer opponent on or off, whether a host's settings are kept for their next visit, pictures per second, and the VR pointer angle
+
+The prefab uses layer 22 for its own camera, so keep that layer free.
 
 ### Bets and item matches in Minecraft
 
@@ -76,7 +95,7 @@ Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants ca
 
 The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, sudden death, damage and speeds, and the same costs and recharge times for its cards. These things are different.
 
-**In both mods**
+**In all versions**
 
 - You play online with friends, each on their own screen, instead of two players at one PC.
 - Up to four players can play in one match: the host can turn on team battles, two against two. A team shares its sun or brains and its cards.
@@ -110,6 +129,13 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - Mario stands on a Cob Cannon to aim and fire it, and can hit the other team.
 - The 2D board is still there, and the host chooses which one to use.
 
+**Only in VRChat**
+
+- You play the 2D board on a TV in the world. On a computer, the middle of your view is the pointer; in VR, it is your hand.
+- Every player hears the match from the TV, only within the distance the world's creator set.
+- VR players can walk away and keep their seat and their place in line.
+- Each host's settings can be kept for their next visit to the world.
+
 **Only in Minecraft**
 
 - You play on a TV that you craft and place in your world. Friends nearby can watch the match on it.
@@ -123,8 +149,9 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 ## Good to know
 
 - Made with sm64coopdx 1.5.1 and Minecraft 26.3. Other versions may not work.
-- Tested with several game windows on one PC. Not yet tested across separate PCs or with a real controller.
-- Please share the builder, not the finished mod. The finished mod has files from your own game in it.
+- The sm64coopdx and Minecraft mods were tested with several game windows on one PC. Not yet tested across separate PCs or with a real controller.
+- The VRChat prefab was tested by one player on a computer. Not yet tested in VR, on Quest, or with several players in VRChat.
+- Please share the builder, not the finished mod or prefab. They have files from your own game in them.
 
 ## Credits
 
@@ -135,12 +162,13 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - Minecraft TV, lawn path repair and the four new lawns (put together from the original art): Slopster. The TV uses the spruce planks texture from Minecraft by Mojang.
 - sm64coopdx: Coop Deluxe Team
 - Fabric: FabricMC
+- VRChat, its SDK and UdonSharp: VRChat Inc. and the UdonSharp authors
 
-The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders.
+The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders. The VRChat page also loads Wasmoon (Lua).
 
 ## Licences
 
-- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft.
+- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft and VRChat.
 - stabledecompile: MIT License ([LICENSE-stabledecompile.txt](LICENSE-stabledecompile.txt))
 - PvZ Widescreen: GNU GPL version 3 ([LICENSE-PvZWidescreen.txt](LICENSE-PvZWidescreen.txt)). Some of its pictures are used, by way of PvZ Plus Plus.
 
@@ -156,4 +184,4 @@ AI was used only for the code, which was made with Claude by Anthropic. No AI wa
 
 ---
 
-Fan-made and free. This project is not endorsed by or affiliated with EA or its licensors, Nintendo, Mojang or Microsoft.
+Fan-made and free. This project is not endorsed by or affiliated with EA or its licensors, Nintendo, Mojang, Microsoft or VRChat Inc.
