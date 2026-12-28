@@ -1,7 +1,8 @@
 # PvZ Versus
 
-Plants vs. Zombies versus matches with friends, in three other games:
+Plants vs. Zombies versus matches with friends, in your browser or in three other games:
 
+- **Browser**: play against the computer, or send a friend a link and play against each other. Nothing to install.
 - **Super Mario 64** (sm64coopdx): play on the classic 2D board, or walk the lawn in 3D as Mario.
 - **Minecraft 26.3** (Java Edition, Fabric): play on a TV in your world while your friends watch.
 - **VRChat**: a TV prefab for your own world. Players walk up to it, and their pointer is the mouse.
@@ -23,7 +24,15 @@ You need:
 
 Your game files stay on your computer. Nothing is uploaded.
 
-You can also download `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
+You can also download `play.html`, `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
+
+### Play in the browser
+
+1. Open the [browser game](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/play.html) and choose your `main.pak`. The page saves what it makes in your browser, so you only do this once.
+2. Press **Play**, choose a side and press **Let's Rock!** The Computer button sets how good your opponent is.
+3. To play with friends, press **Invite** and send them the link. They need their own `main.pak` too. Up to seven friends can join; whoever is not playing watches and waits in the line.
+
+The game runs in the browser of the player who made the link, so that tab has to stay open. A public [PeerJS](https://peerjs.com) server brings the browsers together. Then they connect directly, so you and your friends can see each other's IP address. Only share the link with people you trust. Some networks do not allow direct connections.
 
 ### Install it in sm64coopdx
 
@@ -76,18 +85,18 @@ Press **Bets** at the TV, or use `/pvz bet`.
 ## What is in it
 
 - Plants against zombies, one player on each side or in teams of two, with the original animations, sounds and music
-- Custom, random and quick battles. Quick battles deal both sides random cards that can hold out against each other
+- Custom, random and quick battles. Quick battles deal both sides random cards that can hold out against each other. The plants always get an explosive, and a Coffee Bean if they are dealt mushrooms by day
 - 6 to 10 cards for each side
 - Optional Imitaters for both sides
 - Card bans, up to five for each side
 - Optional upgrade plants and extra zombies
-- A computer opponent, for playing alone or filling up a team
+- A computer opponent with four levels, Easy, Normal, Hard and Lunatic, for playing alone or filling up a team
 - Match modifiers, such as double health, faster recharge or no lawn mowers
 - Cards show how many seconds are left until they are ready
 - A battle line: other players wait, watch and get their turn
 - Ten lawns: Day, Night, Pool, Fog, Roof, Full Pool, 6 Lane Day, Dirt Lane, Dirt Lane Night and Inverse Pool. The host picks one, leaves it to chance, or the players vote, with map bans if the host turns them on
 - Every lawn plays its own music from the original game, and the drums join in when many zombies are on the lawn
-- Rounds: the two teams change sides after each match, and the first to win enough matches wins the round. Best of 3 is the usual setting; the host can choose from a single match up to best of 9
+- Rounds: the two teams change sides after each match, and the players vote for the lawn of every further match. Best of 3 is the usual setting; the host can choose a single match or any length from best of 3 to best of 10. When an even number of matches ends level, one more match decides
 
 Only in sm64coopdx: the 3D lawn, where Mario collects sun, carries and plants cards, and can hit the other team. In the pool gardens he can wade into the water and walk on lily pads. Every lawn has a 3D version, even the sloping Roof.
 
@@ -108,7 +117,7 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - The last defense against a zombie cannot be banned. For example, one of Cactus, Cattail and Blover always stays against the Balloon Zombie.
 - The host can also ban cards for everybody, choose how much sun and how many brains the sides start with, and set how fast sun plants and gravestones produce.
 - The host can change the price, speed and recharge time of single cards (Wall-nut, Tall-nut, Pumpkin and Garlic have health instead of speed), move the line between the two sides, and turn on match modifiers.
-- You can play against the computer, on three levels.
+- You can play against the computer, on four levels.
 - The host can turn on upgrade plants: Gatling Pea, Twin Sunflower, Gloom-shroom, Winter Melon, Spikerock, Cob Cannon, Cattail and Gold Magnet.
 - Upgrade plants go on free ground like any other plant. Cob Cannon needs two free squares.
 - Upgrade plants cost more than in Plants vs. Zombies: Gatling Pea 425, Twin Sunflower 200, Gloom-shroom 225, Winter Melon 500, Spikerock 225, Cattail 275 and Cob Cannon 600.
@@ -164,11 +173,11 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - Fabric: FabricMC
 - VRChat, its SDK and UdonSharp: VRChat Inc. and the UdonSharp authors
 
-The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders. The VRChat page also loads Wasmoon (Lua).
+The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders. The VRChat page and the browser game also load Wasmoon (Lua), and the browser game loads PeerJS for playing with friends.
 
 ## Licences
 
-- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft and VRChat.
+- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft, VRChat and the browser.
 - stabledecompile: MIT License ([LICENSE-stabledecompile.txt](LICENSE-stabledecompile.txt))
 - PvZ Widescreen: GNU GPL version 3 ([LICENSE-PvZWidescreen.txt](LICENSE-PvZWidescreen.txt)). Some of its pictures are used, by way of PvZ Plus Plus.
 

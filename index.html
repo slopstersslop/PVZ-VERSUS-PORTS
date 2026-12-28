@@ -12,14 +12,77 @@ h1{margin:0 0 4px;font-size:30px;line-height:1.2}h2{font-size:20px;margin:0}p{ma
 section{border-top:1px solid #d8d0ae;margin-top:22px;padding-top:20px}
 a{color:#2f6216}
 .btn{display:inline-block;background:#3f7d20;color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:12px 24px;margin:8px 0}.btn:hover{background:#2f6216}.btn:focus-visible{outline:3px solid #1f2a17;outline-offset:3px}
+.pvz body{background:#1d2b16 var(--title) center/cover fixed;padding-top:20px;color:#f1ead2}
+.pvz body::before{content:"";display:block;width:100%;max-width:560px;aspect-ratio:700/116;margin:0 auto 34px;background:var(--logo) center/contain no-repeat}
+.pvz main{position:relative;background:none;box-shadow:none;border-radius:0;padding:52px 58px 112px 50px;max-width:720px;z-index:0;--soft:#c9cbe0;--ink:#f1ead2;--leaf2:#9be45a;--line:#6b6d91;--bad:#ff9d86}
+.pvz main::before{content:"";position:absolute;inset:0;z-index:-1;border-style:solid;border-width:0;border-image:var(--panel) 97 120 112 107 fill/97px 120px 112px 107px stretch}
+.pvz main::after{content:"";position:absolute;left:50%;top:-43px;width:187px;height:64px;margin-left:-97px;background:var(--skull)}
+.pvz code,.pvz #who{background:#12131f;color:#f1ead2;border:1px solid #6b6d91}
+.pvz #who::placeholder{color:#a9abc6}
+.pvz a:not(.btn){color:var(--leaf2)}
+.pvz #drop{background:#12131f;border-color:#8f92bd}.pvz #drop.over{background:#26304a}
+.pvz [data-sign]{color:transparent!important;background:var(--t) left center/var(--tw) var(--th) no-repeat;min-height:var(--th);-webkit-user-select:none;user-select:none;overflow:hidden}
+.pvz h1[data-sign]{font-size:20px;line-height:1}.pvz summary[data-sign]{list-style:none;font-size:14px}.pvz summary::-webkit-details-marker{display:none}
+.pvz h2[data-sign],.pvz label[data-sign]{font-size:15px;line-height:1.4}.pvz label[data-sign]+#who{margin-top:0}
+.pvz .btn[data-sign],.pvz #drop b[data-sign]{position:relative;display:inline-block;border-style:solid;border-width:0 35px 0 36px;border-image:var(--btn) 0 35 0 36 fill/0 35px 0 36px stretch;border-radius:0;padding:0;min-width:calc(var(--tw) + 70px);height:max(46px,calc(var(--th) + 14px));background:none;font-size:12px;line-height:46px;white-space:nowrap}
+.pvz .btn[data-sign]::after,.pvz #drop b[data-sign]::after{content:"";position:absolute;inset:0 -35px 4px -36px;background:var(--t) center/var(--tw) var(--th) no-repeat}
+.pvz .btn[data-sign]:hover::after,.pvz #drop:hover b[data-sign]::after{background-image:var(--hot)}
+.pvz .btn[data-sign]:active{border-image-source:var(--btn2)}.pvz .btn[data-sign]:active::after{translate:1px 1px}
+.pvz .btn[data-sign],.pvz #drop b[data-sign]{overflow:visible}
+.pvz button:focus-visible,.pvz input:focus-visible,.pvz a:focus-visible,.pvz summary:focus-visible,.pvz input:focus-visible+b{outline-color:#ffe066}
+.pvz .bar{position:relative;width:321px;max-width:100%;height:84px;margin:10px auto 0;border-radius:0;overflow:visible;background:var(--dirt) left bottom/321px 53px no-repeat}
+.pvz .bar i{position:absolute;left:4px;bottom:33px;height:33px;max-width:314px;background:var(--grass) left top no-repeat;transition:width .3s}
+.pvz .bar i::after{content:"";position:absolute;right:-36px;bottom:-6px;width:73px;height:71px;background:var(--roll) center/contain no-repeat;animation:roll 4s linear infinite}
+@keyframes roll{to{rotate:360deg}}@media(prefers-reduced-motion:reduce){.pvz .bar i::after{animation:none}}
+.pvz #work #step{text-align:center}
+@media(max-width:560px){.pvz main{padding:42px 36px 70px 30px}.pvz main::before{border-image-width:58px 72px 67px 64px}.pvz main::after{scale:.7;top:-38px}}
+.pvz .soft{color:#c9cbe0}.pvz section{border-color:#6b6d91}
 </style>
 </head>
 <body><main>
 <h1>PvZ Versus</h1>
-<p>Plants vs. Zombies versus matches with friends, in three other games. Choose one, pick your own <b>main.pak</b> from Plants vs. Zombies: Game of the Year Edition, and the page makes the mod or prefab for you.</p>
+<p>Plants vs. Zombies versus matches with friends, in your browser or in three other games. Choose one and pick your own <b>main.pak</b> from Plants vs. Zombies: Game of the Year Edition.</p>
+<section><h2>In your browser</h2><p>Play against the computer, or send a friend a link and play against each other. Nothing to install.</p><a class="btn" href="play.html">Play in the browser</a></section>
 <section><h2>Super Mario 64 (sm64coopdx)</h2><p>Play on the classic 2D board, or walk the lawn in 3D as Mario.</p><a class="btn" href="coopdx.html">Make the sm64coopdx mod</a></section>
 <section><h2>Minecraft 26.3 (Java Edition, Fabric)</h2><p>Play on a TV in your world while your friends watch.</p><a class="btn" href="minecraft.html">Make the Minecraft mod</a></section>
 <section><h2>VRChat worlds</h2><p>Put a TV in your own world that players walk up to and play on.</p><a class="btn" href="vrchat.html">Make the VRChat prefab</a></section>
 <section><p class="soft">You need <a href="https://store.steampowered.com/app/3590">Plants vs. Zombies GOTY Edition</a>. <a href="https://store.steampowered.com/app/3654560">Plants vs. Zombies: Replanted</a> does not work with the builder.</p><p class="soft">Your game files stay on your computer. Nothing is uploaded.</p><p class="soft">Fan-made and free. This project is not endorsed by or affiliated with EA or its licensors, Nintendo, Mojang, Microsoft or VRChat Inc.</p></section>
-</main></body>
+</main><script type="module">
+//---------------- the look: the game's own menu art, taken from the player's main.pak and kept in this browser. Without it the page is plain
+const db=()=>new Promise((ok,no)=>{const r=indexedDB.open('pvz-versus',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+async function store(mode,f){const b=await db();try{return await new Promise((ok,no)=>{const t=b.transaction('files',mode);let v;f(t.objectStore('files'),x=>v=x);t.oncomplete=()=>ok(v);t.onerror=t.onabort=()=>no(t.error||Error('stopped'))})}finally{b.close()}}
+const LOOK=['images/titlescreen.jpg','images/pvz_logo.jpg','images/pvz_logo_.png','images/options_menuback.jpg','images/options_menuback_.png','images/loadbar_dirt.png','images/loadbar_grass.png','reanim/sodrollcap.png','images/dialog_header.png',
+  ...['options_backtogamebutton0','options_backtogamebutton2','options_checkbox0','options_checkbox1','options_sliderslot','options_sliderknob2'].map(n=>'images/'+n+'.png'),...['','down_'].flatMap(d=>['left','middle','right'].map(n=>'images/button_'+d+n+'.png')),
+  ...['top','center','bottom'].flatMap(y=>['left','middle','right'].map(x=>'images/dialog_'+y+x+'.png')),...['18','18greeninset','18brightgreeninset','24','36greeninset','36brightgreeninset'].flatMap(n=>['.png','.txt'].map(e=>'data/dwarventodcraft'+n+e))];
+const css=document.documentElement.style,pic={},fonts={};let dressed=false;
+const sheet=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.ceil(w));c.height=Math.max(1,Math.ceil(h));return[c,c.getContext('2d')]};
+const asUrl=c=>new Promise(ok=>c.toBlob(b=>ok('url('+URL.createObjectURL(b)+')')));
+function readFont(im,t){const list=n=>{const i=t.indexOf('Define '+n);return i<0?'':t.slice(i,t.indexOf(';\n',i)+1||t.indexOf(');',i)+1)},nums=s=>(s.slice(s.indexOf('(')).match(/-?\d+/g)||[]).map(Number),strs=n=>{const a=t.indexOf('Define '+n);if(a<0)return[];const o=[];let i=t.indexOf('(',a)+1;for(;;){while(t[i]!=="'"&&t[i]!=='"'&&t[i]!==')')i++;if(t[i]===')')return o;const q=t[i];let j=t.indexOf(q,i+2);o.push(t.slice(i+1,j));i=j+1}};
+  const cs=strs('CharList'),w=nums(list('WidthList')),r=nums(list('RectList')),o=nums(list('OffsetList')),kp=strs('KerningPairs'),kv=nums(list('KerningValues')),g={},k={};cs.forEach((c,i)=>g[c]={w:w[i],x:r[i*4],y:r[i*4+1],W:r[i*4+2],H:r[i*4+3],ox:o[i*2],oy:o[i*2+1]});kp.forEach((c,i)=>k[c]=kv[i]);
+  g[' ']={w:+t.match(/\(' '\) \((\d+)\)/)[1],W:0};return{im,g,k,h:im.height}}
+function measure(f,t){let w=0;for(let i=0;i<t.length;i++){const g=f.g[t[i]];if(g)w+=g.w+(f.k[t[i]+t[i+1]]||0)}return w}
+// writes with one of the game's fonts, in lines no wider than max
+function write(f,t,max,left,tint){const lines=[];let l='';for(const w of t.split(' ')){const n=l?l+' '+w:w;if(l&&measure(f,n)>max){lines.push(l);l=w}else l=n}lines.push(l);
+  const W=Math.max(...lines.map(l=>measure(f,l)))+8,[c,g]=sheet(W,f.h*lines.length);lines.forEach((l,n)=>{let x=4+(left?0:(W-8-measure(f,l))/2);for(let i=0;i<l.length;i++){const q=f.g[l[i]];if(!q)continue;if(q.W)g.drawImage(f.im,q.x,q.y,q.W,q.H,Math.round(x)+q.ox,n*f.h+q.oy,q.W,q.H);x+=q.w+(f.k[l[i]+l[i+1]]||0)}});
+  if(tint){const[c2,g2]=sheet(c.width,c.height);g2.fillStyle=tint;g2.fillRect(0,0,c.width,c.height);g2.globalCompositeOperation='multiply';g2.drawImage(c,0,0);g2.globalCompositeOperation='destination-in';g2.drawImage(c,0,0);return c2}return c}
+// the words stay in the page for whoever reads it another way; the game's letters are drawn over them
+async function sign(el){const kind=el.dataset.sign,t=el.textContent.trim().replace(/[^ -~]/g,''),room=Math.max(120,(el.parentElement.clientWidth||600)-(kind==='button'?70:8)),key=t+'|'+room;if(el.signed===key||!t)return;el.signed=key;
+  const big=kind==='big',f=big?'36greeninset':'18greeninset',c=kind==='head'?write(fonts['24'],t,room,true,'#e0bb62'):kind==='small'||kind==='dim'?write(fonts['18'],t,room,true,kind==='dim'?'#6b6d91':'#e0bb62'):write(fonts[f],t,room);el.style.setProperty('--t',await asUrl(c));el.style.setProperty('--tw',c.width+'px');el.style.setProperty('--th',c.height+'px');
+  if(kind==='button'||big)el.style.setProperty('--hot',await asUrl(write(fonts[f.replace('green','brightgreen')],t,room)))}
+const signs=()=>{if(dressed)document.querySelectorAll('[data-sign]').forEach(e=>sign(e))};
+async function dress(F){
+  if(dressed||!F)return;const im={};await Promise.all(LOOK.filter(n=>!n.endsWith('.txt')).map(async n=>{if(!F[n])throw Error(n+' is missing');im[n.slice(n.lastIndexOf('/')+1).replace(/\.\w+$/,'')]=await createImageBitmap(new Blob([F[n]]))}));
+  const T=new TextDecoder('latin1');for(const n of['18','18greeninset','18brightgreeninset','24','36greeninset','36brightgreeninset'])fonts[n]=readFont(im['dwarventodcraft'+n],T.decode(F['data/dwarventodcraft'+n+'.txt']).replace(/\r/g,''));
+  // some pictures come as a photo and a second picture that says how clear each point is
+  const cut=n=>{const a=im[n],m=im[n+'_'],[c,g]=sheet(a.width,a.height),[c2,g2]=sheet(a.width,a.height);g.drawImage(a,0,0);g2.drawImage(m,0,0);const p=g.getImageData(0,0,a.width,a.height),q=g2.getImageData(0,0,a.width,a.height);for(let i=3;i<p.data.length;i+=4)p.data[i]=q.data[i-3];g.putImageData(p,0,0);return c};
+  const row=l=>{const[c,g]=sheet(l.reduce((s,a)=>s+a.width,0),l[0].height);let x=0;for(const a of l){g.drawImage(a,x,0);x+=a.width}return c},one=a=>{const[c,g]=sheet(a.width,a.height);g.drawImage(a,0,0);return c},three=p=>['left','middle','right'].map(x=>im[p+x]);
+  const rows=['top','center','bottom'].map(y=>row(three('dialog_'+y))),[panel,g]=sheet(rows[0].width,rows.reduce((s,r)=>s+r.height,0));let y=0;for(const r of rows){g.drawImage(r,0,y);y+=r.height}
+  const V={title:one(im.titlescreen),logo:cut('pvz_logo'),stone:cut('options_menuback'),dirt:one(im.loadbar_dirt),grass:one(im.loadbar_grass),roll:one(im.sodrollcap),skull:one(im.dialog_header),back:one(im.options_backtogamebutton0),back2:one(im.options_backtogamebutton2),box0:one(im.options_checkbox0),box1:one(im.options_checkbox1),slot:one(im.options_sliderslot),knob:one(im.options_sliderknob2),btn:row(three('button_')),btn2:row(three('button_down_')),panel};
+  await Promise.all(Object.keys(V).map(async n=>css.setProperty('--'+n,await asUrl(V[n]))));dressed=true;document.documentElement.classList.add('pvz');
+  const mark=(q,k)=>document.querySelectorAll(q).forEach(e=>{if(!e.dataset.sign)e.dataset.sign=k});mark('h1','head');mark('main h2,summary,main label[for]','small');mark('.btn,#drop b','button');
+  document.querySelectorAll('[data-sign]').forEach(e=>new MutationObserver(()=>sign(e)).observe(e,{childList:true,characterData:true,subtree:true}));new ResizeObserver(signs).observe(document.body);signs();new MutationObserver(signs).observe(document.body,{attributes:true,attributeFilter:['hidden'],subtree:true})}
+const plain=e=>console.warn('plain look:',e);
+const wear=F=>{const o={};for(const n of LOOK)if(F[n])o[n]=F[n].slice();dress(o).then(()=>store('readwrite',s=>s.put(o,'look'))).catch(plain)};
+store('readonly',(s,out)=>{s.get('look').onsuccess=e=>out(e.target.result)}).then(dress).catch(plain);
+</script></body>
 </html>
