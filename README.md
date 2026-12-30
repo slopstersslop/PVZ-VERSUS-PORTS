@@ -1,8 +1,9 @@
 # PvZ Versus
 
-Plants vs. Zombies versus matches with friends, in your browser or in three other games:
+Plants vs. Zombies versus matches with friends, in your browser, in a Windows game of its own, or in three other games:
 
 - **Browser**: play against the computer, or send a friend a link and play against each other. Nothing to install.
+- **Windows**: a game of its own. Play against the computer, or online with friends by room code or IP address.
 - **Super Mario 64** (sm64coopdx): play on the classic 2D board, or walk the lawn in 3D as Mario.
 - **Minecraft 26.3** (Java Edition, Fabric): play on a TV in your world while your friends watch.
 - **VRChat**: a TV prefab for your own world. Players walk up to it, and their pointer is the mouse.
@@ -11,9 +12,9 @@ Plants vs. Zombies versus matches with friends, in your browser or in three othe
 
 **[Open the builder](https://slopstersslop.github.io/PVZ-VERSUS-PORTS/)**
 
-This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod, or the VRChat prefab, from your own copy of the game.
+This project has no Plants vs. Zombies files in it. The builder is a web page that makes the mod, the VRChat prefab or the Windows game from your own copy of the game.
 
-1. Open the builder and choose sm64coopdx, Minecraft or VRChat.
+1. Open the builder and choose Windows, sm64coopdx, Minecraft or VRChat.
 2. Choose `main.pak` from your Plants vs. Zombies folder. On Steam, right-click the game, then Manage, then Browse local files.
 3. Wait a few minutes with the tab open, then save the file it makes.
 
@@ -24,7 +25,7 @@ You need:
 
 Your game files stay on your computer. Nothing is uploaded.
 
-You can also download `game.html`, `play.html`, `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
+You can also download `game.html`, `play.html`, `windows.html`, `coopdx.html`, `minecraft.html` or `vrchat.html` from this repository and open it in your browser.
 
 ### Play in the browser
 
@@ -33,6 +34,20 @@ You can also download `game.html`, `play.html`, `coopdx.html`, `minecraft.html` 
 3. To play with friends, press **Invite** and send them the link. They need their own `main.pak` too. Up to seven friends can join; whoever is not playing watches and waits in the line.
 
 The game runs in the browser of the player who made the link, so that tab has to stay open. A public [PeerJS](https://peerjs.com) server brings the browsers together. Then they connect directly, so you and your friends can see each other's IP address. Only share the link with people you trust. Some networks do not allow direct connections.
+
+### Play the Windows game
+
+For Windows 10 or 11, 64 bit, with a graphics card that has DirectX 10 or newer.
+
+1. Extract `PvZ Versus for Windows.zip` and start `PvZ Versus.exe`. Keep the `data` folder next to it.
+2. To play with friends, choose **Host a Game** and send them the room code. They choose **Join a Game** and type it in. Up to 12 players can be in a room; whoever is not playing watches and waits in the line.
+3. You can also join by IP address, in your own network or over a VPN such as Radmin VPN. The port is 47777 (UDP). The host has to let in everybody who joins without the code.
+
+- Everybody needs exactly the same version. The game checks this, and the version is in the corner of the title screen.
+- Windows or your antivirus may stop the program or ask first, because it is new and not signed. It is your choice whether to run it. The first time you host or join, Windows may also ask about the firewall.
+- Matches use rollback netcode: your own moves show at once, also on a slow connection.
+- Players connect directly to each other, and everything between them is encrypted. **Players in the same room can see each other's IP address**, so only play with people you trust.
+- Room codes go through [ntfy.sh](https://ntfy.sh), a free public service. It sees your IP address, but not the code, your name or the match. Public STUN servers from Google and Cloudflare tell the game what your address looks like from outside. Nothing is sent while you play against the computer.
 
 ### Install it in sm64coopdx
 
@@ -145,6 +160,11 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - VR players can walk away and keep their seat and their place in line.
 - Each host's settings can be kept for their next visit to the world.
 
+**Only in the Windows game**
+
+- Room codes, joining by IP address, a list of games in your own network, and a host who can lock the room or remove players.
+- If the host leaves, the next player runs the room.
+
 **Only in Minecraft**
 
 - You play on a TV that you craft and place in your world. Friends nearby can watch the match on it.
@@ -159,8 +179,9 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 
 - Made with sm64coopdx 1.5.1 and Minecraft 26.3. Other versions may not work.
 - The sm64coopdx and Minecraft mods were tested with several game windows on one PC. Not yet tested across separate PCs or with a real controller.
+- The Windows game was tested with several copies on one PC over pretended bad connections. Not yet tested between two homes.
 - The VRChat prefab was tested by one player on a computer. Not yet tested in VR, on Quest, or with several players in VRChat.
-- Please share the builder, not the finished mod or prefab. They have files from your own game in them.
+- Please share the builder, not the finished mod, prefab or Windows game. They have files from your own game in them.
 
 ## Credits
 
@@ -172,12 +193,14 @@ The matches follow the VS mode of PvZ Plus Plus: the same gravestones, targets, 
 - sm64coopdx: Coop Deluxe Team
 - Fabric: FabricMC
 - VRChat, its SDK and UdonSharp: VRChat Inc. and the UdonSharp authors
+- SharpDX, used by the Windows game: Alexandre Mutel (MIT License, its text comes with the game)
+- ntfy.sh, which passes on the Windows game's room codes: Philipp C. Heckel
 
-The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders. The VRChat page and the browser game also load Wasmoon (Lua), and the browser game loads PeerJS for playing with friends.
+The builder also loads Pyodide, NumPy, Pillow, libopenmpt (through chiptune3) and wasm-media-encoders. The Windows page, the VRChat page and the browser game also load Wasmoon (Lua), and the browser game loads PeerJS for playing with friends.
 
 ## Licences
 
-- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft, VRChat and the browser.
+- PvZ Plus Plus: Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). Changed here: its versus mode was rewritten in Lua, with a 3D lawn and a battle line added, and taken over to Minecraft, VRChat, Windows and the browser.
 - stabledecompile: MIT License ([LICENSE-stabledecompile.txt](LICENSE-stabledecompile.txt))
 - PvZ Widescreen: GNU GPL version 3 ([LICENSE-PvZWidescreen.txt](LICENSE-PvZWidescreen.txt)). Some of its pictures are used, by way of PvZ Plus Plus.
 
